@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Pricing Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="pricing">
+        <h1>Our Pricing Plans</h1>
+
+
+        <!-- Price Toggle Switch -->
+        <label class="switch">
+            <span>Monthly</span>
+            <input type="checkbox" id="priceToggle">
+            <span class="slider"></span>
+            <span>Yearly</span>
+        </label>
+
+        <div class="pricing-wrapper">
+
+
+            <!-- Basic Plan -->
+            <article class="plan">
+                <h2>Basic</h2>
+                <p class="price" data-month="$9/mo" data-year="$90/yr">$9/mo</p>
+                <ul class="features">
+                    <li>1 User</li>
+                    <li>5GB Storage</li>
+                    <li>Email Support</li>
+                </ul>
+                <button>Select Plan</button>
+            </article>
+
+
+            <!-- Pro Plan (Most Popular) -->
+            <article class="plan popular">
+                <div class="badge">Most Popular</div>
+                <h2>Pro</h2>
+                <p class="price" data-month="$29/mo" data-year="$290/yr">$29/mo</p>
+                <ul class="features">
+                    <li>5 Users</li>
+                    <li>50GB Storage</li>
+                    <li>Priority Support</li>
+                </ul>
+                <button>Select Plan</button>
+            </article>
+
+
+
+            <!-- Enterprise Plan -->
+            <article class="plan">
+                <h2>Enterprise</h2>
+                <p class="price" data-month="$99/mo" data-year="$990/yr">$99/mo</p>
+                <ul class="features">
+                    <li>Unlimited Users</li>
+                    <li>500GB Storage</li>
+                    <li>24/7 Support</li>
+                </ul>
+                <button>Select Plan</button>
+            </article>
+        </div>
+    </section>
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
